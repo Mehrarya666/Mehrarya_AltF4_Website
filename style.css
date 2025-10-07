@@ -1,0 +1,52 @@
+* {margin:0;padding:0;box-sizing:border-box;font-family:'Tahoma',sans-serif;}
+html, body {height:100%;width:100%;overflow-x:hidden;color:#fff;text-align:center;background:#000;scroll-behavior:smooth;}
+
+/* Gradient + Background Animation */
+body {
+  background: linear-gradient(120deg,#00ff00,#000,#00ff00);
+  background-size:600% 600%;
+  animation: gradientBG 25s ease infinite;
+}
+@keyframes gradientBG {0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+
+/* Particles */
+.particles {position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;}
+.particle {position:absolute;width:5px;height:5px;background:rgba(0,255,0,0.7);border-radius:50%;animation: float 10s linear infinite;}
+@keyframes float {0%{transform:translateY(0) translateX(0);}50%{transform:translateY(-50px) translateX(50px);}100%{transform:translateY(0) translateX(0);}}
+
+/* Header Neon */
+header{position:relative;z-index:2;margin-top:50px;}
+h1.neon, .subtitle{transition:all 0.6s ease;}
+h1.neon{font-size:4rem;color:#00ff00;text-shadow:0 0 5px #00ff00,0 0 10px #00ff00,0 0 20px #00ff00,0 0 40px #00ff00;animation:flicker 2s infinite alternate;}
+@keyframes flicker{0%,19%,21%,23%,25%,54%,56%,100%{opacity:1;}20%,22%,24%,55%{opacity:0.3;}}
+p.subtitle{font-size:1.5rem;color:#ccc;animation:fadeIn 2s ease forwards 1s;}
+@keyframes fadeIn{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
+
+/* Social Buttons 3D */
+.links-container {overflow-x:auto;padding:20px 0;width:100%;display:flex;justify-content:center;}
+.links {display:flex;gap:15px;min-width:max-content;transition:all 0.3s ease;}
+.link-btn{display:flex;align-items:center;gap:12px;padding:12px 25px;border-radius:20px;border:2px solid #fff;background:rgba(255,255,255,0.05);color:#fff;font-size:1.2rem;font-weight:bold;text-decoration:none;transition:all 0.4s ease;box-shadow:0 0 10px rgba(0,255,0,0.5);position:relative;cursor:pointer;white-space:nowrap;transform-style:preserve-3d;}
+.link-btn .icon{width:22px;height:22px;transition:0.3s;}
+.link-btn:hover{transform:scale(1.25) rotateX(8deg) rotateY(8deg);background:rgba(0,255,0,0.3);box-shadow:0 0 60px #00ff00,0 0 120px #00ff00;}
+
+/* About Section + Glow */
+.about-section{padding:50px 20px;position:relative;z-index:2;}
+.about-content{max-width:900px;margin:0 auto;background:rgba(0,0,0,0.5);padding:30px;border-radius:20px;box-shadow:0 0 70px #00ff00;transform-style:preserve-3d;}
+.about-content h2.neon{font-size:2.5rem;margin-bottom:15px;text-shadow:0 0 5px #00ff00,0 0 10px #00ff00,0 0 20px #00ff00;}
+.about-content p.about-text{font-size:1.2rem;color:#ccc;line-height:1.6;}
+
+/* Glow RGB برای My bro for ever */
+.bro{padding:5px 10px;border-radius:10px;display:inline-block;box-shadow:0 0 25px red,0 0 50px green;}
+.bestfriend{padding:3px 8px;border-radius:8px;box-shadow:0 0 12px #ffff00,0 0 24px #ffff00;display:inline-block;}
+.love{padding:3px 8px;border-radius:8px;box-shadow:0 0 12px #ff5555,0 0 24px #ff5555;display:inline-block;}
+
+/* Footer */
+footer{position:relative;width:100%;z-index:2;margin-top:50px;}
+.footer-content{position:relative;padding:60px 20px;background:rgba(0,0,0,0.9);border-top:2px solid #00ff00;box-shadow:0 -0 70px #00ff00;overflow:hidden;}
+.footer-content p{font-size:1.3rem;color:#00ff00;text-shadow:0 0 20px #00ff00;}
+.footer-glow{position:absolute;bottom:0;left:0;width:100%;height:12px;background:linear-gradient(90deg,#00ff00,#000,#00ff00);animation: glowAnim 3s linear infinite;}
+@keyframes glowAnim{0%{background-position:0% 0%;}50%{background-position:100% 0%;}100%{background-position:0% 0%;}}
+
+/* Notification */
+#copy-notify{position:fixed;top:20px;right:20px;background:#00ff00;color:#000;padding:10px 15px;border-radius:15px;opacity:0;pointer-events:none;transition:all 0.5s;z-index:100;animation: bounceIn 0.5s;}
+@keyframes bounceIn{0%{transform:scale(0);}50%{transform:scale(1.2);}100%{transform:scale(1);}}
